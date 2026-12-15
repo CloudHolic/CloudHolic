@@ -20,6 +20,17 @@ Well... someday I can do it...
 
 <br/>
 
+### <img src="https://avatars.githubusercontent.com/vsrg-lab?s=64" width="24" height="24" align="top" alt=""> [VSRG Lab](https://github.com/vsrg-lab)
+
+Chart analysis and difficulty estimation for vertical scrolling rhythm games.
+
+<a href="https://github.com/vsrg-lab/VsrgRating"><img src="https://github-stats-extended.vercel.app/api/pin?username=CloudHolic&repo=vsrg-lab%2FVsrgRating&description_lines_count=2&theme=material-palenight" alt="VsrgRating" align="top"/></a>
+<a href="https://github.com/vsrg-lab/urc-converter"><img src="https://github-stats-extended.vercel.app/api/pin?username=CloudHolic&repo=vsrg-lab%2Furc-converter&description_lines_count=2&theme=material-palenight" alt="urc-converter" align="top"/></a>
+
+### <img src="https://avatars.githubusercontent.com/HarmonyRL?s=64" width="24" height="24" align="top" alt=""> [HarmonyRL](https://github.com/HarmonyRL)
+
+Chord progressions for a melody, from transformer models fine-tuned with reinforcement learning.
+
 Github Stats
 ------------
 
