@@ -1,7 +1,7 @@
 ML engineer working on model design and training, with an interest in games (especially VSRGs) and music.
 Before ML, years of desktop development in C# and WPF.
 
-Blog: [cloudholic.github.io](https://blog.cloudholic.dev/)
+Blog: [blog.cloudholic.dev](https://blog.cloudholic.dev/)
 
 <br/>
 
