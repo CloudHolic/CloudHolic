@@ -24,7 +24,7 @@ Github Stats
 ------------
 
 ![CloudHolic's GitHub stats](https://github-stats-extended.vercel.app/api?username=CloudHolic&show_icons=true&include_all_commits=true&theme=material-palenight)
-![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs?username=CloudHolic&layout=compact&langs_count=10&theme=material-palenight)
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs?username=CloudHolic&layout=compact&langs_count=12&theme=material-palenight)
 ------------
 
 New to CP!
